@@ -1,5 +1,5 @@
 {
-  "ts": 1797671904,
+  "ts": 1797759006,
   "phase": "done",
   "mode": "boid",
   "processed": 0,
@@ -7,5 +7,5 @@
   "rows_db": 106832,
   "errors": 0,
   "warnings": 2430,
-  "elapsed_sec": 818
+  "elapsed_sec": 861
 }
